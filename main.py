@@ -21,7 +21,7 @@ from pathlib import Path
 # is neither quick nor a question by the time the cousin shows up.
 ENTRY_LINE = (
     "WARNING: This human's 'quick question' takes forty minutes "
-    "and ends with a story about their cousin."
+    "and ends with a story about a cousin you have never met."
 )
 
 
